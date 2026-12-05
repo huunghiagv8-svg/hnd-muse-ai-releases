@@ -4,7 +4,7 @@
   "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v1.9.9/HND_Muse_AI_Setup_V1.9.9.exe",
   "bytes": 143327354,
   "sha256": "3d2827736b5ede24b01013b557535a51170add79e590e23367758ad2261bc96c",
-  "notes": "1. Tich hop Urban VPN My tu dong (Toan dien ca Chrome va Che do API): cau noi proxy noi bo 127.0.0.1:5699, tu chon node My manh, tu gia han token, doi IP nhanh, bat/tat 1 cham va giu nguyen proxy tra phi rieng.\n2. Sua triet de loi Tab Tao Video lech nhan vat/rot anh tham chieu: tu dong chia se anh cho moi prompt + cong tac khoa khuon mat & khung hinh goc Image-to-Video.\n3. Sua loi Kiem tra han muc Muse.ai: lay han muc thuc te truc tiep va tu dong do lai Next-Action moi khi Muse cap nhat web.",
+  "notes": "1. Tích hợp Urban VPN Mỹ tự động (Toàn diện cả Chrome & Chế độ API): cầu nối proxy nội bộ 127.0.0.1:5699, tự chọn node Mỹ mạnh, tự gia hạn token, đổi IP nhanh 1 chạm, không ghi đè tài khoản đã gắn proxy riêng.\n2. Sửa triệt để lỗi Tab Tạo Video lệch nhân vật / rớt ảnh tham chiếu: tự động chia sẻ ảnh cho mọi prompt + công tắc khóa ảnh gốc & khuôn mặt (Image-to-Video).\n3. Sửa triệt để lỗi Kiểm tra hạn mức Muse.ai: đọc hạn mức trực tiếp từ Muse.ai và tự động dò lại Next-Action mới.",
   "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v1.9.9",
   "published_utc": "2026-12-05T04:12:06.292442+00:00"
 }
