@@ -1,10 +1,10 @@
 {
-  "version": "1.9.9",
-  "filename": "HND_Muse_AI_Setup_V1.9.9.exe",
-  "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v1.9.9/HND_Muse_AI_Setup_V1.9.9.exe",
-  "bytes": 143327354,
-  "sha256": "3d2827736b5ede24b01013b557535a51170add79e590e23367758ad2261bc96c",
-  "notes": "1. Tích hợp Urban VPN Mỹ tự động (Toàn diện cả Chrome & Chế độ API): cầu nối proxy nội bộ 127.0.0.1:5699, tự chọn node Mỹ mạnh, tự gia hạn token, đổi IP nhanh 1 chạm, không ghi đè tài khoản đã gắn proxy riêng.\n2. Sửa triệt để lỗi Tab Tạo Video lệch nhân vật / rớt ảnh tham chiếu: tự động chia sẻ ảnh cho mọi prompt + công tắc khóa ảnh gốc & khuôn mặt (Image-to-Video).\n3. Sửa triệt để lỗi Kiểm tra hạn mức Muse.ai: đọc hạn mức trực tiếp từ Muse.ai và tự động dò lại Next-Action mới.",
-  "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v1.9.9",
-  "published_utc": "2026-12-05T04:12:06.292442+00:00"
+  "version": "2.0.0",
+  "filename": "HND_Muse_AI_Setup_V2.0.0.exe",
+  "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v2.0.0/HND_Muse_AI_Setup_V2.0.0.exe",
+  "bytes": 143350672,
+  "sha256": "8771fae9b66da47e129652c6946cd7b197fce31b3bc8db20bf27de2f33fa9e38",
+  "notes": "HND Muse AI V2.0.0: 1. Tich hop VPNGate MS-SSTP sieu nhanh 1-Click (mac dinh uu tien Nhat Ban 500-1886 Mbps + chuyen nhanh My, khong can cai phan mem/driver ngoai, tu ngat an toan khi tat tool). 2. Tich hop song song Urban VPN My (Proxy rieng 127.0.0.1:5699 cho Chrome & API, giu nguyen proxy tra phi). 3. Bao gom toan bo ban va Tab Tao Video giu dung anh goc/khuon mat + Kiem tra han muc Muse.ai truc tiep.",
+  "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v2.0.0",
+  "published_utc": "2026-12-05T07:39:38.930820+00:00"
 }
