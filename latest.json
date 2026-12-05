@@ -4,7 +4,7 @@
   "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v2.0.0/HND_Muse_AI_Setup_V2.0.0.exe",
   "bytes": 143350672,
   "sha256": "8771fae9b66da47e129652c6946cd7b197fce31b3bc8db20bf27de2f33fa9e38",
-  "notes": "HND Muse AI V2.0.0: 1. Tich hop VPNGate MS-SSTP sieu nhanh 1-Click (mac dinh uu tien Nhat Ban 500-1886 Mbps + chuyen nhanh My, khong can cai phan mem/driver ngoai, tu ngat an toan khi tat tool). 2. Tich hop song song Urban VPN My (Proxy rieng 127.0.0.1:5699 cho Chrome & API, giu nguyen proxy tra phi). 3. Bao gom toan bo ban va Tab Tao Video giu dung anh goc/khuon mat + Kiem tra han muc Muse.ai truc tiep.",
+  "notes": "1. Tích hợp VPNGate MS-SSTP siêu nhanh 1-Click (mặc định ưu tiên Nhật Bản 500–1.886 Mbps + chuyển nhanh Mỹ): chạy gốc Windows không cần cài phần mềm hay driver ngoài, tự lọc chứng chỉ SSL Let's Encrypt hợp lệ, tự ngắt an toàn khi đóng tool.\n2. Tích hợp song song Urban VPN Mỹ (cầu nối Proxy riêng 127.0.0.1:5699 cho Chrome & API, không đổi IP toàn máy, tự tắt chống chồng 2 lớp VPN và giữ nguyên proxy trả phí).\n3. Bao gồm đầy đủ bản vá Tab Tạo Video giữ đúng ảnh gốc/khuôn mặt (Image-to-Video) + Kiểm tra hạn mức Muse.ai trực tiếp tự dò Next-Action mới.",
   "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v2.0.0",
   "published_utc": "2026-12-05T07:39:38.930820+00:00"
 }
