@@ -1,10 +1,10 @@
 {
-  "version": "2.0.0",
-  "filename": "HND_Muse_AI_Setup_V2.0.0.exe",
-  "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v2.0.0/HND_Muse_AI_Setup_V2.0.0.exe",
-  "bytes": 143382613,
-  "sha256": "9893a531d1cdf04e512724db9a60b1cd1b5561aee18f4831f1e6eab6bdcebaeb",
-  "notes": "1. Tích hợp VPNGate MS-SSTP siêu nhanh 1-Click (mặc định ưu tiên Nhật Bản 500–1.886 Mbps + chuyển nhanh Mỹ): chạy gốc Windows không cần cài phần mềm hay driver ngoài, tự lọc chứng chỉ SSL Let's Encrypt hợp lệ, tự ngắt an toàn khi đóng tool.\n2. Tích hợp song song Urban VPN Mỹ (cầu nối Proxy riêng 127.0.0.1:5699 cho Chrome & API, không đổi IP toàn máy, tự tắt chống chồng 2 lớp VPN và giữ nguyên proxy trả phí).\n3. Sửa triệt để lỗi ghép video tự động treo 5%: bổ sung watchdog tự phục hồi các tác vụ ghép bị kẹt/lỗi, nút 🔄 Ghép lại ngay trên hàng đợi, pipeline FFmpeg 3 tầng chuẩn hóa độ phân giải/FPS/audio và vá ghép tập Xưởng Phim.\n4. Bao gồm đầy đủ bản vá Tab Tạo Video giữ đúng ảnh gốc/khuôn mặt (Image-to-Video) + Kiểm tra hạn mức Muse.ai trực tiếp tự dò Next-Action mới.",
-  "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v2.0.0",
-  "published_utc": "2026-12-05T10:57:11.385352+00:00"
+  "version": "2.1.0",
+  "filename": "HND_Muse_AI_Setup_V2.1.0.exe",
+  "download_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/download/v2.1.0/HND_Muse_AI_Setup_V2.1.0.exe",
+  "bytes": 143418133,
+  "sha256": "a0af50ba738467079f6202284a72b23c429e311ec68044cbb7771dc54a0abea9",
+  "notes": "HND Muse AI V2.1.0 — Muse 2 Smart Duration 30s, Review Studio Pro, 7-Day Video Limit Guard & Bulk Account Manager:\n- Muse 2 Smart Duration (<=30s tao truc tiep, >30s tu chia toi uu 30s/clip + chong duoi le <6s + ngan sach tu loi thoai) tren tat ca cac tab: Tao video, Shopee AFF Video, Tro ly kich ban, Clone Video, Xuong Phim, Workflow va Review Studio.\n- Review Studio: sua triet de loi extra_forbidden / thieu bo giong review / bo qua hang doi / dung giua chung / khong tiep tuc tu dong; tu dong reset cot thiet lap sau khi bam Tao de dan link moi lien tiep; them nut Tao lai noi dung cho tung hang.\n- Tu dong phat hien gioi han luot Video 7 ngay cua Muse: hien dong ho dem nguoc 7 ngay, tu dong OFF tai khoan het luot, tu xoay task sang tai khoan khac va tuy chon tu bat lai sau 7 ngay.\n- Tab Tai khoan bo cuc gon dep toi da, tich chon nhieu tai khoan, thanh thao tac hang loat + Menu chuot phai day du (chon TK loi/OFF, Bat/Tat/Xoa hang loat, Auto-Login tat ca & Auto-Login cac TK da chon).",
+  "release_url": "https://github.com/huunghiagv8-svg/hnd-muse-ai-releases/releases/tag/v2.1.0",
+  "published_utc": "2026-12-31T16:07:07.087763+00:00"
 }
